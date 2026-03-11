@@ -8,10 +8,10 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="relative ">
-      <div className="absolute left-0 top-0 w-full z-50">
+      {/* <div className="absolute left-0 top-0 w-full z-50">
         <Navbar />
-      </div>
-
+      </div> */}
+      <Navbar/>
       <Hero />
       <HotTopics />
       <AboutFirm />

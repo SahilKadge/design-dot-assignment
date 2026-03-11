@@ -44,7 +44,7 @@ const Hero = () => {
             </div>
             <div className=' relative flex flex-col items-center lg:items-start justify-center h-fit lg:h-full w-full  overflow-x-hidden px-[5%] mt-[70px] xl:mt-[100px]'>
                 <div className='font-bold text-[#B8B3B3] text-[10px] md:text-[12px] xl:text-[16px] uppercase'>Accountants and Global Business Advisors</div>
-                <div className='font-poppins font-bold text-[30px] md:text-[50px] lg:text-[40px] xl:text-[50px] 2xl:text-[64px] leading-[40px] md:leading-[55px] lg:leading-[50px] xl:leading-[60px] text-[#FFFFFF] mt-[20px] '>
+                <div className='font-poppins font-bold text-center lg:text-start text-[30px] md:text-[50px] lg:text-[40px] xl:text-[50px] 2xl:text-[64px] leading-[40px] md:leading-[55px] lg:leading-[50px] xl:leading-[60px] text-[#FFFFFF] mt-[20px] '>
                     EMPOWERED <br className='' />
                     WORKPLACES</div>
                 <div className='bg-[#D9D9D9] h-[2px] lg:h-[4.5px] w-[50%] lg:w-[300px] 2xl:w-[440px] mt-[12px] lg:mt-[5.5px] rounded-full'></div>
